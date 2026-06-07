@@ -1,0 +1,81 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body class="sunny">
+
+<div class="container">
+
+    <h1>🌤 Weather Forecast</h1>
+
+    <input
+        type="text"
+        id="cityInput"
+        placeholder="Search city and press Enter..."
+    >
+
+    <div class="weather-card">
+
+        <img
+            id="icon"
+            class="weather-icon"
+            src=""
+            alt=""
+        >
+
+        <h2 id="city">Search a city</h2>
+
+        <div class="temp" id="temp">
+            --°C
+        </div>
+
+        <div class="description" id="description">
+            Weather information
+        </div>
+
+        <div class="info">
+
+            <div class="box">
+                <span>💧 Humidity</span>
+                <p id="humidity">--%</p>
+            </div>
+
+            <div class="box">
+                <span>🌬 Wind</span>
+                <p id="wind">-- m/s</p>
+            </div>
+
+        </div>
+
+        <div class="chart-container">
+            <canvas id="weatherChart"></canvas>
+        </div>
+
+        <div class="advice-box">
+
+            <h3>💡 Today's Advice</h3>
+
+            <ul id="adviceList">
+                <li>Search a city first</li>
+            </ul>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="fetchAPI_OPenWeatherMap.js"></script>
+
+</body>
+</html>
+```
